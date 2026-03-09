@@ -1,0 +1,167 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>
+            Projects
+        </title>
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: #7b7b7b;
+                color: #222222;
+                display: block;
+            }
+              nav {
+                background: grey;
+                justify-content: space-between;
+                align-items: center;
+                padding: 0 10px;
+                flex-direction: row;
+                display: flex;
+                margin: auto;
+            }
+             nav li a:hover{
+                color: blue;
+                text-decoration: underline;
+            }    
+            ul {
+                display: flex;
+                list-style: none;
+                gap: 10px;
+                text-align: right;
+                justify-content: flex-end;
+            }
+            li a {
+                margin-left: 20px;
+                color: #222222;
+                text-decoration: none;
+                }
+            .logo img {
+                background: url("/path");
+                width: 100px;
+                height: 100px;
+                display: block;
+                text-indent: -9999px;
+                text-align: left;
+            }
+            h1{
+                text-align: center;
+            }
+            
+             @media (max-width: 768px) {
+                .intro { flex-direction: column; }
+                }
+                 footer {
+            padding: 20px 0;
+            background-color: grey;
+            text-align: center;
+            color: #000;
+        }
+        .footer-column {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+        }
+        .footer-column ul{
+        list-style: none;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    .footer-column li a{
+        color: #000;
+        text-decoration: none;
+        display: block;
+        padding: 5px 0;
+        transition: color 0.3s;
+    }
+    .footer-column li a:hover{
+        color: blue;
+        text-decoration: underline;
+    }
+    .container {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px;
+    }
+    .card{
+        flex: 1 1 200px;
+        background-color: #f4f4f4;
+        border: 1px solid #ddd;
+        box-shadow: 0 4px 8px rgpa(0,0,0,0.1);
+        text-align: center;
+        min-width: 200px;
+    }
+    .card h2{
+        margin-top: 0;
+    }
+        </style>
+    </head>
+    <body>
+          <header>
+            <nav>
+                 <div class = "logo">
+                        <img src="assets\logo.png" alt="Logo">
+                    </div>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <h1>About Me</h1>
+
+        <div class="container">
+            <div class="card">
+                <h2>Objective</h2>
+                <p>I am cloud system admnistrator trainee seeking a position in life to utilize my skills and abilities and 
+                    achieve professional growth while being resourceful, innovative, 
+                    and flexible. To add valuable assets to your esteemed organization 
+                    as an active member.</p>
+            </div>
+             <div class="card">
+                <h2>Skills</h2>
+                    <p>Computer literacy</p>
+                    <p>Microsoft office</p>
+                    <p>Report writing </p>
+                    <p>Research</p>
+                    <p>Monitoring</p>
+                    <p>Cybersecurity</p>
+            </div>
+             <div class="card">
+                <h2>Experience</h2>
+                <p>Company: CSIR</p>
+                <p>Duration: 10 May 2021 to 30 April 2022 </p>
+                <p>Occupation: Student Work Integrated Learning</p>
+                <p>Company: Codetribe: Mlab</p>
+                <p>Duration: 02 May 2018 to 30 October 2018 </p>
+                <p>Occupation: Mobile Application Developer Trainee</p>
+             </div>
+             <div class="card">
+                <h2>Education</h2>
+                <p>GRADE 12 TSHEHLWANENG SENIOR SECONDARY SCHOOL</p>
+                <p>YEAR 2011 </p>
+                <p>CYBERSECURITY BOOTCAMP TRAINING TECH4DEV</p>
+                <p>YEAR 2023</p>
+            </div> 
+        </div>
+        <footer>
+             <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+        </footer>
+    </body>
+</html>

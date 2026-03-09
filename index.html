@@ -1,0 +1,143 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>
+           Home
+        </title>
+
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: #7b7b7b;
+                color: black;
+            }
+            h1{
+                display: block;
+                font-size: 32px;
+                margin-block-start: 10.67px;
+                margin-block-end: 10.67px;
+                margin-inline-start: 0px;
+                margin-inline-end: 0px;
+                font-weight: bold;
+                unicode-bidi: isolate;
+            }
+            nav {
+                background: grey;
+                justify-content: space-between;
+                align-items: center;
+                padding: 0 10px;
+                flex-direction: row;
+                display: flex;
+                margin: auto;
+            }
+             nav li a:hover{
+                color: blue;
+                text-decoration: underline;
+            }    
+            ul {
+                display: flex;
+                list-style: none;
+                gap: 10px;
+                text-align: right;
+                justify-content: flex-end;
+                
+            }
+        
+            li a {
+                margin-left: 20px;
+                color: black;
+                text-decoration: none;
+                }
+            .logo img {
+                background: url("/path");
+                width: 100px;
+                height: 100px;
+                display: block;
+                text-indent: -9999px;
+            }
+            section{
+                text-align: center;
+            }
+            section img{
+                width: 300px;
+                margin-left: 40px;
+                margin: 20px 0;
+            }
+            @media (max-width: 768px) {
+                .intro { flex-direction: column; }
+                }
+        footer {
+            padding: 20px 0;
+            background-color: grey;
+            text-align: center;
+            color: #000;
+        }
+        .footer-column {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+        }
+        .footer-column ul{
+        list-style: none;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    .footer-column li a{
+        color: #000;
+        text-decoration: none;
+        display: block;
+        padding: 5px 0;
+        transition: color 0.3s;
+    }
+    .footer-column li a:hover{
+        color: blue;
+        text-decoration: underline;
+    }
+        </style>
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                 <div class = "logo">
+                        <img src="assets\logo.png" alt="Logo">
+                    </div>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section>
+            <div>
+                <h1>Hello, I'm Sedikane Eva Mogoru</h1>
+                <p>I am Cloud System Administrator Trainee. 
+                    Welcome to my Portfolio website.
+                </p>
+            </div>
+            <div>
+                <img src="assets\picture.png" alt="Portfolio Image"/>
+            </div>
+        </section>
+    </body>
+
+    <footer>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </footer>
+</html>
+
+
